@@ -6,7 +6,7 @@ todo:
 * push and delete for matches
 * login
 * registration
-
+* totals and reports
 
 
 done:
