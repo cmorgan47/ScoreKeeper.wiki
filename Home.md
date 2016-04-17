@@ -7,6 +7,8 @@ todo:
 * login
 * registration
 * totals and reports
+* wait indicator
+* notifications
 
 
 done:
